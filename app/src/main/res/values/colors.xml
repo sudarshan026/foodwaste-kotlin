@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette -->
+    <color name="primary">#2ECC71</color>
+    <color name="primary_dark">#27AE60</color>
+    <color name="primary_light">#E9F7EF</color>
+
+    <!-- Background -->
+    <color name="background">#F8F9FA</color>
+    <color name="card">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A2E</color>
+    <color name="text_secondary">#6C757D</color>
+    <color name="text_light">#ADB5BD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status / Urgency -->
+    <color name="danger">#E74C3C</color>
+    <color name="danger_light">#FADBD8</color>
+    <color name="warning">#F39C12</color>
+    <color name="warning_light">#FEF5E7</color>
+    <color name="safe">#2ECC71</color>
+    <color name="safe_light">#E9F7EF</color>
+
+    <!-- UI Elements -->
+    <color name="border">#E9ECEF</color>
+    <color name="divider">#DEE2E6</color>
+
+    <!-- Greys -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grey_100">#F8F9FA</color>
+    <color name="grey_200">#E9ECEF</color>
+    <color name="grey_300">#DEE2E6</color>
+    <color name="grey_400">#CED4DA</color>
+    <color name="grey_500">#ADB5BD</color>
+
+    <!-- Chart Colors -->
+    <color name="chart_blue">#3498DB</color>
+    <color name="chart_orange">#F39C12</color>
+    <color name="chart_purple">#9B59B6</color>
+    <color name="chart_teal">#1ABC9C</color>
+    <color name="teal_light">#E8F8F5</color>
+</resources>

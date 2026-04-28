@@ -1,0 +1,43 @@
+# Built application files
+*.apk
+*.aar
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, api keys, etc.)
+local.properties
+
+# Android Studio
+*.iml
+.idea/
+.DS_Store
+*.hprof
+
+# Node (legacy)
+node_modules/
+
+# Env files
+.env
+.env*.local
+
+# Expo (legacy)
+.expo/
+
+# Google Services (contains API keys)
+# Uncomment the line below if you don't want to track this:
+# app/google-services.json

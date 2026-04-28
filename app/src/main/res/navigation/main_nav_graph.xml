@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main_nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <!-- Home -->
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.sudarshan.foodwasteapp.ui.home.HomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Inventory -->
+    <fragment
+        android:id="@+id/nav_inventory"
+        android:name="com.sudarshan.foodwasteapp.ui.inventory.InventoryFragment"
+        android:label="@string/nav_inventory"
+        tools:layout="@layout/fragment_inventory">
+        <action
+            android:id="@+id/action_inventory_to_addEdit"
+            app:destination="@id/addEditItemFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditItemFragment"
+        android:name="com.sudarshan.foodwasteapp.ui.inventory.AddEditItemFragment"
+        android:label="@string/add_item_title"
+        tools:layout="@layout/fragment_add_edit_item">
+        <argument
+            android:name="foodItemId"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <!-- Recipes -->
+    <fragment
+        android:id="@+id/nav_recipes"
+        android:name="com.sudarshan.foodwasteapp.ui.recipes.RecipeListFragment"
+        android:label="@string/nav_recipes"
+        tools:layout="@layout/fragment_recipe_list">
+        <action
+            android:id="@+id/action_recipes_to_detail"
+            app:destination="@id/recipeDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/recipeDetailFragment"
+        android:name="com.sudarshan.foodwasteapp.ui.recipes.RecipeDetailFragment"
+        android:label="Recipe Detail"
+        tools:layout="@layout/fragment_recipe_detail">
+        <argument
+            android:name="recipeId"
+            app:argType="string" />
+    </fragment>
+
+    <!-- Donate -->
+    <fragment
+        android:id="@+id/nav_donate"
+        android:name="com.sudarshan.foodwasteapp.ui.donate.SelectItemsFragment"
+        android:label="@string/nav_donate"
+        tools:layout="@layout/fragment_select_items">
+        <action
+            android:id="@+id/action_select_to_ngoList"
+            app:destination="@id/ngoListFragment" />
+        <action
+            android:id="@+id/action_select_to_history"
+            app:destination="@id/donationHistoryFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/ngoListFragment"
+        android:name="com.sudarshan.foodwasteapp.ui.donate.NGOListFragment"
+        android:label="@string/ngo_list_title"
+        tools:layout="@layout/fragment_ngo_list">
+        <action
+            android:id="@+id/action_ngo_to_confirm"
+            app:destination="@id/donationConfirmFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/donationConfirmFragment"
+        android:name="com.sudarshan.foodwasteapp.ui.donate.DonationConfirmFragment"
+        android:label="@string/confirm_donation_title"
+        tools:layout="@layout/fragment_donation_confirm" />
+
+    <fragment
+        android:id="@+id/donationHistoryFragment"
+        android:name="com.sudarshan.foodwasteapp.ui.donate.DonationHistoryFragment"
+        android:label="@string/donation_history_title"
+        tools:layout="@layout/fragment_donation_history" />
+
+    <!-- Analytics -->
+    <fragment
+        android:id="@+id/nav_analytics"
+        android:name="com.sudarshan.foodwasteapp.ui.analytics.AnalyticsFragment"
+        android:label="@string/nav_analytics"
+        tools:layout="@layout/fragment_analytics" />
+</navigation>

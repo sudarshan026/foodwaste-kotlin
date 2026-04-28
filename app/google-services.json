@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "302347631842",
+    "project_id": "foodwasteapp-7404e",
+    "storage_bucket": "foodwasteapp-7404e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302347631842:android:87b76be9756a2f2accb2bb",
+        "android_client_info": {
+          "package_name": "com.sudarshan.foodwasteapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAIZtD4s-dSMfAbjVVRLEYIBNrEDw9fsSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
